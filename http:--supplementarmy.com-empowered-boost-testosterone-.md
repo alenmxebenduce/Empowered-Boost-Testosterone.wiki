@@ -1,0 +1,3 @@
+The deer antler velvet extract is generally harvested thoroughly from deer in Korea or New Zealand. This velvet is saturated with useful hormones and different properties that <a href="http://supplementarmy.com/empowered-boost-testosterone/">Empowered Boost Testosterone</a>   promote the production of testosterone and providing benefits similar to that of other overall performance enhancers, yet this is all natural. 
+
+http://supplementarmy.com/empowered-boost-testosterone/
